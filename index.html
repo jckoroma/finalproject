@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>TaskFlow 💗</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>✨ TaskFlow Manager ✨</h1>
+
+    <!-- Input Section -->
+    <div class="form">
+        <input type="text" id="taskInput" placeholder="Enter your task...">
+
+        <select id="priority">
+            <option value="Low">Low</option>
+            <option value="Medium">Medium</option>
+            <option value="High">High</option>
+        </select>
+
+        <label>
+            <input type="checkbox" id="important"> Important 💖
+        </label>
+
+        <button onclick="addTask()">Add Task</button>
+    </div>
+
+    <!-- Task Display -->
+    <div id="taskmanager"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
